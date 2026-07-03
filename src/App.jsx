@@ -1,10 +1,10 @@
 import React, { lazy, Suspense } from 'react';
 
-const About = lazy(() => import('./components/About'));
-const Projects = lazy(() => import('./components/Projects'));
-const Skills = lazy(() => import('./components/Skills'));
-const Resume = lazy(() => import('./components/Resume'));
-const Contact = lazy(() => import('./components/Contact'));
+const About = lazy(() => import('./components/about'));
+const Projects = lazy(() => import('./components/projects'));
+const Skills = lazy(() => import('./components/skills'));
+const Resume = lazy(() => import('./components/resume'));
+const Contact = lazy(() => import('./components/contact'));
 
 function App() {
   const navStyles = {
